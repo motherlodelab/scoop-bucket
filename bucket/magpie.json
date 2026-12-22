@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/motherlodelab/magpie/releases/download/v0.2.0/magpie_0.2.0_windows_amd64.zip",
+            "bin": [
+                "magpie.exe"
+            ],
+            "hash": "d599780e84b53a43f085fbd38875e2c0c174adcea9c76db17ada652e671ea4e9"
+        },
+        "arm64": {
+            "url": "https://github.com/motherlodelab/magpie/releases/download/v0.2.0/magpie_0.2.0_windows_arm64.zip",
+            "bin": [
+                "magpie.exe"
+            ],
+            "hash": "e695ea3bd68f06bff61822ab869042831ef11b52d34d67f8281a693fb00d2562"
+        }
+    },
+    "homepage": "https://magpiescraper.com",
+    "license": "AGPL-3.0-or-later",
+    "description": "Fast, single-binary web scraper for humans and agents"
+}
