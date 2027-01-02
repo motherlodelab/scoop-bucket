@@ -1,19 +1,19 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/motherlodelab/magpie/releases/download/v0.8.0/magpie_0.8.0_windows_amd64.zip",
+            "url": "https://github.com/motherlodelab/magpie/releases/download/v0.9.0/magpie_0.9.0_windows_amd64.zip",
             "bin": [
                 "magpie.exe"
             ],
-            "hash": "c7d677c0ef24d98fd6097cd2a0c433e5e55107619083a36a69202160c7c1e202"
+            "hash": "cea1366e6d17064d540315640fdced75422937e51c1f868938dacc718bdaeb8a"
         },
         "arm64": {
-            "url": "https://github.com/motherlodelab/magpie/releases/download/v0.8.0/magpie_0.8.0_windows_arm64.zip",
+            "url": "https://github.com/motherlodelab/magpie/releases/download/v0.9.0/magpie_0.9.0_windows_arm64.zip",
             "bin": [
                 "magpie.exe"
             ],
-            "hash": "5aed5e4f4574214fe87953dd5834ec683f1f018adb66f782beccff802c975d6a"
+            "hash": "f94d054fc482a1aa554d64d396d58811d20b17ce99c9fb559e78738b255b7da7"
         }
     },
     "homepage": "https://magpiescraper.com",
